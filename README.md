@@ -1,7 +1,7 @@
 # Hotel Booking Project
 
 ## 📌 Overview
-This project was a **hotel booking web application** built as a collaboration with a friend.  
+This project was a **hotel booking web application** built as a collaboration with a friend in November 2019.  
 - **Frontend:** Implemented using Angular (my responsibility).  
 - **Backend:** Developed by another friend, providing data through APIs.  
 - **Goal:** To create a functional booking system while learning modern web application structure.
@@ -25,6 +25,7 @@ The project helped me:
 - **Other Tools:** Git for version control, browser dev tools for debugging
 
 ## 📊 Outcome
+- Here is a demo video: https://drive.google.com/file/d/1cAZJs73882Lg0YPI7vcdSPvct4tINFLn/view?usp=drive_link
 - Delivered a working hotel booking application with recommendation.  
 - Strengthened my understanding of Angular components, services, and data binding.  
 - Learned how to structure a project for scalability and maintainability.  
